@@ -1,0 +1,19 @@
+{
+  "name": "pokemon-card-browser",
+  "version": "1.0.0",
+  "description": "Offline Pokémon TCG card browser PWA",
+  "main": "download-cards.js",
+  "scripts": {
+    "download": "node download-cards.js",
+    "serve": "npx http-server -p 8000 -c-1"
+  },
+  "keywords": [
+    "pokemon",
+    "tcg",
+    "cards",
+    "pwa",
+    "offline"
+  ],
+  "author": "",
+  "license": "MIT"
+}
